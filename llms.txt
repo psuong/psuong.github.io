@@ -3,6 +3,7 @@
 - [Projects](https://psuong.github.io/projects/)
 
 ## Posts
+- [C# Unions and Explicit Struct Layouts](https://psuong.github.io/posts/unions-and-explicit-struct-layouts/)
 - [Taskgraph and SIMD](https://psuong.github.io/posts/taskgraph-and-simd/)
 - [Writing a BindGenerator](https://psuong.github.io/posts/bindgen/)
 - [BinGet v2.x.x](https://psuong.github.io/posts/bingetv2/)

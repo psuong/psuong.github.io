@@ -6,8 +6,19 @@
     <description>Recent content in Posts on Porrith Suong</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Sep 2026 23:01:09 -0400</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://psuong.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>C# Unions and Explicit Struct Layouts</title>
+      <link>https://psuong.github.io/posts/unions-and-explicit-struct-layouts/</link>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://psuong.github.io/posts/unions-and-explicit-struct-layouts/</guid>
+      <description>&lt;h1 id=&#34;background&#34;&gt;Background&lt;/h1&gt;
+&lt;p&gt;So, I often hear from many programmers nowadays, unions in C and C++ are a pretty archaic feature and not as useful. I
+always wondered why since I find them incredibly useful to create structs of a deterministic size to represent multiple types.&lt;/p&gt;
+&lt;p&gt;Most modern languages use some form of polymorphism where you can inherit a base type and then cast the base type its
+inherited type as a generic form of a complex type. For example,&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Taskgraph and SIMD</title>
       <link>https://psuong.github.io/posts/taskgraph-and-simd/</link>
